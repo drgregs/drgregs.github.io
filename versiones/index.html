@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/png" href="/favicon_innovest.png" />
+    <title>Innovest · Versiones de la web</title>
+    <style>
+      :root {
+        --bg: #f6f6f4;
+        --card: #ffffff;
+        --ink: #16181c;
+        --muted: #5d636c;
+        --line: #e2e2de;
+        --accent: #0e6b4d;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      main { max-width: 960px; margin: 0 auto; padding: 56px 20px 80px; }
+      h1 { font-size: 32px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.01em; }
+      .lead { color: var(--muted); margin: 0 0 32px; max-width: 60ch; }
+      ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+      li a {
+        display: grid;
+        grid-template-columns: 56px 1fr auto;
+        gap: 16px;
+        align-items: center;
+        padding: 18px 20px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        color: inherit;
+        text-decoration: none;
+        transition: border-color 0.15s, transform 0.15s;
+      }
+      li a:hover { border-color: #b9bdb6; transform: translateY(-1px); }
+      li a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+      .letter {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 44px; height: 44px; border-radius: 999px;
+        background: var(--ink); color: #fff; font-weight: 700; font-size: 18px; text-transform: uppercase;
+      }
+      .title { font-weight: 600; margin: 0; }
+      .desc { color: var(--muted); margin: 2px 0 0; font-size: 15px; }
+      .date { color: var(--muted); font-size: 14px; white-space: nowrap; }
+      .note { margin-top: 32px; color: var(--muted); font-size: 14px; }
+      @media (max-width: 560px) {
+        li a { grid-template-columns: 44px 1fr; }
+        .date { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Versiones de la web de Innovest</h1>
+      <p class="lead">
+        Todas las propuestas, en vivo, para compararlas con el equipo. Dentro de cada versión, el selector de abajo
+        (A B C D E) permite saltar de una a otra.
+      </p>
+      <ol>
+        <li>
+          <a href="/versiones/abc/a">
+            <span class="letter">A</span>
+            <span><p class="title">Logotipo que se compone, con destellos</p><p class="desc">Portada oscura centrada en el logotipo, que se forma con rombos.</p></span>
+            <span class="date">30-11-2026</span>
+          </a>
+        </li>
+        <li>
+          <a href="/versiones/abc/b">
+            <span class="letter">B</span>
+            <span><p class="title">«Serrano 63»</p><p class="desc">Papel claro con la foto del equipo junto al titular.</p></span>
+            <span class="date">30-11-2026</span>
+          </a>
+        </li>
+        <li>
+          <a href="/versiones/abc/c">
+            <span class="letter">C</span>
+            <span><p class="title">A sin destellos y el árbol de las generaciones</p><p class="desc">La portada A, más la semilla que crece al hacer scroll.</p></span>
+            <span class="date">30-11-2026</span>
+          </a>
+        </li>
+        <li>
+          <a href="/versiones/d/">
+            <span class="letter">D</span>
+            <span><p class="title">Inspirada en Abante</p><p class="desc">Fondo crema, foto real en la portada, secciones alineadas a la izquierda.</p></span>
+            <span class="date">01-12-2026</span>
+          </a>
+        </li>
+        <li>
+          <a href="/">
+            <span class="letter">E</span>
+            <span><p class="title">Siguiendo las skills de diseño</p><p class="desc">Blanco, tinta azul y verde de marca; fotos del equipo a gran tamaño, textos llanos y casi sin efectos.</p></span>
+            <span class="date">01-12-2026</span>
+          </a>
+        </li>
+      </ol>
+      <p class="note">Estas páginas son solo para revisión interna: no se indexan en buscadores.</p>
+    </main>
+  </body>
+</html>

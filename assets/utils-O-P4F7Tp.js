@@ -1,0 +1,1 @@
+const e={enero:0,febrero:1,marzo:2,abril:3,mayo:4,junio:5,julio:6,agosto:7,septiembre:8,setiembre:8,octubre:9,noviembre:10,diciembre:11};function t(t){const[r,o,i]=t.trim().toLowerCase().split(/\s+/),n=e[o];return r&&void 0!==n&&i?new Date(Number(i),n,Number(r)):new Date(0)}function r(e){return[...e].sort((e,r)=>t(r.date).getTime()-t(e.date).getTime())}export{t as p,r as s};

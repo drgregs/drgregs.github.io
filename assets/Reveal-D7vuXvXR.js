@@ -1,0 +1,1 @@
+import{m as a,j as i}from"./motion-CBerR_Gk.js";const e=({children:e,className:s,delay:n=0,y:o=18,as:t="div"})=>{const r=a[t];return i.jsx(r,{className:s,initial:{opacity:0,y:o},whileInView:{opacity:1,y:0},viewport:{once:!0,margin:"0px 0px -12% 0px"},transition:{duration:.9,delay:n,ease:[.22,1,.36,1]},children:e})};export{e as R};
